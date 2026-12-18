@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-compare"
+version = "0.1.0"
+description = "Local-first CLI that runs the same prompt against two OpenAI-compatible endpoints (default Ollama) and diffs the outputs side by side."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+prompt-compare = "prompt_compare.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

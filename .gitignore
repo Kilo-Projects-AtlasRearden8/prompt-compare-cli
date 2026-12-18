@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+prompt_compare_runs/
+build/
+*.egg-info/
